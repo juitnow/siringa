@@ -1,6 +1,6 @@
 {
   "name": "siringa",
-  "version": "0.4.53",
+  "version": "0.4.54",
   "description": "Simple type-checking injection library for Typescript",
   "main": "./dist/index.cjs",
   "module": "./dist/index.mjs",
@@ -28,8 +28,8 @@
   "author": "Juit Developers <developers@juit.com>",
   "license": "Apache-2.0",
   "devDependencies": {
-    "@plugjs/build": "^0.7.21",
-    "@plugjs/tsd": "^0.7.23"
+    "@plugjs/build": "^0.7.22",
+    "@plugjs/tsd": "^0.7.24"
   },
   "directories": {
     "test": "test"
